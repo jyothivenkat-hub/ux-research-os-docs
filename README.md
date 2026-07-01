@@ -1,9 +1,9 @@
 # UX Research Operating System
 
-An end-to-end research operating system for running product research with AI-assisted workflows.
+End to end research OS with AI agents: perform competitive analysis, generate briefs and questionnaires, convert transcripts to research reports, and track Jira or Linear-ready issues from one connected workflow.
 
 **Live app:** https://research-two-nu.vercel.app  
-**Latest deployment:** https://research-glp0fpj3x-jyothivenkats-projects.vercel.app
+**Production deploy:** verified July 1, 2026
 
 The source code is private. This public page documents what the system is and where to try it.
 
