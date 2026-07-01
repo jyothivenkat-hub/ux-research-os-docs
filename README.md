@@ -2,13 +2,14 @@
 
 End to end research OS with AI agents: perform competitive analysis, generate briefs and questionnaires, convert transcripts to research reports, and track Jira or Linear-ready issues from one connected workflow.
 
-**Live app:** https://research-two-nu.vercel.app  
+**Live app and product overview:** https://research-two-nu.vercel.app  
 **Production deploy:** verified July 1, 2026
 
-The source code is private. This public page documents what the system is and where to try it.
+The source code is private. This public page documents what the system is and where to try it, while the Vercel app now includes a landing page that explains the product before the live demo workspace.
 
 ## What It Does
 
+- Public product landing page with the Vercel link, product explanation, and live demo entry point.
 - Competitive analysis with public source capture and evidence-gap tracking.
 - Research brief generation from a hypothesis, decision, target users, and known risks.
 - Qualitative or quantitative questionnaire generation.
